@@ -1,5 +1,7 @@
 # iptv-skill
 
+Documentation: [christopherwhull.github.io/iptv-skill/](https://christopherwhull.github.io/iptv-skill/)
+
 An AI skill for network engineers who design or troubleshoot IPTV, cable TV, and live video. It works with Claude Code and other agents that read `SKILL.md`. The files are plain Markdown, so you can also just read them.
 
 ## What it covers
